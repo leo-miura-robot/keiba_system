@@ -1,0 +1,21 @@
+# Local staging/export archives
+_zip_staging*/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Generated reports and runtime outputs
+reports/
+outputs/
+models/
+data/
+
+# Local database/model/data artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.pkl
+*.pickle
+*.cbm
